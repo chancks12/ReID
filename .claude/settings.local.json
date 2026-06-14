@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(python main.py)",
+      "Bash(python -c \"import open_clip; print\\('open_clip version:', open_clip.__version__\\)\")",
+      "Bash(pip install *)",
+      "WebSearch",
+      "Skill(update-config)"
+    ]
+  }
+}
